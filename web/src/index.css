@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #1c1c1e;
+  background: #faf7f1;
+  font-synthesis: none;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(105, 179, 106, 0.32);
+}
+
+@layer components {
+  .primary-button {
+    @apply inline-flex h-14 items-center justify-center gap-3 rounded-lg bg-forest px-7 text-sm font-semibold text-white shadow-[0_12px_28px_rgba(13,59,42,0.18)] transition duration-300 hover:-translate-y-0.5 hover:bg-forest/90 focus:outline-none focus:ring-4 focus:ring-sage/35;
+  }
+
+  .secondary-button {
+    @apply inline-flex h-14 items-center justify-center rounded-lg border border-forest/10 bg-white/60 px-7 text-sm font-semibold text-forest backdrop-blur transition duration-300 hover:-translate-y-0.5 hover:bg-white focus:outline-none focus:ring-4 focus:ring-sage/25;
+  }
+
+  .outline-button {
+    @apply inline-flex h-11 items-center justify-center rounded-lg border border-forest/20 bg-white/50 px-5 text-sm font-semibold text-forest transition duration-300 hover:-translate-y-0.5 hover:border-forest/30 hover:bg-white focus:outline-none focus:ring-4 focus:ring-sage/25;
+  }
+
+  .icon-button {
+    @apply inline-flex h-11 w-11 items-center justify-center rounded-full border border-forest/10 bg-white/50 text-forest transition duration-300 hover:-translate-y-0.5 hover:bg-white hover:shadow-[0_10px_22px_rgba(13,59,42,0.1)] focus:outline-none focus:ring-4 focus:ring-sage/25;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
